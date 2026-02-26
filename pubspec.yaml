@@ -1,0 +1,49 @@
+name: cscric
+description: Cricket AI Team Builder App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.4.0
+
+  # Networking
+  dio: ^5.3.0
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Routing
+  go_router: ^14.0.0
+
+  # Optional (Recommended for JSON parsing)
+  json_annotation: ^4.9.0
+
+  # Optional (Future charts for stats)
+  fl_chart: ^0.66.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Code generation
+  build_runner: ^2.4.8
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+
+
+flutter:
+  uses-material-design: true
